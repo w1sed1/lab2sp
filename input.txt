@@ -1,0 +1,28 @@
+import Foundation
+
+func guessTheNumber() {
+let secret = Int.random(in: 1...10)
+var attempts = 0
+var guessed = false
+
+print(" Вгадай число від 1 до 10")
+
+while !guessed {
+print("Введи свій варіант: ", terminator: "")
+if let input = readLine(), let number = Int(input) {
+attempts += 1
+if number == secret {
+print(" Правильно! Ти вгадав за \(attempts) спроб.")
+guessed = true
+} else if number < secret {
+print(" Загадане число більше")
+} else {
+print(" Загадане число менше")
+}
+} else {
+print(" Введи коректне число")
+}
+}
+}
+
+guessTheNumber()

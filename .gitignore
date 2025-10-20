@@ -1,0 +1,14 @@
+# Папка налаштувань Visual Studio
+.vs/
+
+# Папки збірки та тимчасові файли
+[Bb]uild/
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+out/
+
+# Файли користувача
+*.user
+*.suo
